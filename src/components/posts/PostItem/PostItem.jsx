@@ -1,6 +1,6 @@
 import React, { useContext, useRef, useState } from 'react'
 import { Avatar, Button, Card, Textarea } from "flowbite-react";
-import Comment from '../comment';
+import Comment from '../Comment';
 import { FaComment, FaHeart, FaShare } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 import AddComment from '../AddComment';
